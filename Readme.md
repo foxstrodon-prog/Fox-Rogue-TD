@@ -2,12 +2,18 @@
 
 Welcome to **Dual Front TD**! This is a 100% free indie passion project built for tower defense fans who appreciate deep buildcraft, challenging waves, and zero mobile paywalls. No ads, no microtransactions, and all previous APK builds remain preserved and playable on our GitHub releases page.
 
-- **Latest Android APK (`v0.0.1.062`):** [`apk/Dual-Front-TD-v0.0.1.062-debug.apk`](apk/Dual-Front-TD-v0.0.1.062-debug.apk)
+- **Latest Android APK (`v0.0.1.063`):** [Dual-Front-TD-direct-v0.0.1.063.apk](apk/Dual-Front-TD-direct-v0.0.1.063.apk)
 - **Local ADB Companion Runner:** [`apk/Dual-Front-TD-ADB.exe`](apk/Dual-Front-TD-ADB.exe)
 
 ---
 
-### 🚀 What's New in Version 0.0.1.062 (Build #83)
+### 🚀 What's New in Version 0.0.1.063 (Build #84)
+
+- Added an in-app Patch Notes panel inside the pause menu.
+- Bundled offline release history so version notes open without internet access.
+- Improved pause menu layout with quick access to recent version changes.
+
+#### Version 0.0.1.062 (Build #83)
 
 📊 **Balance & Telemetry Updates**
 - **Run Reports:** at the end of every run the game saves a short summary (towers, waves, buffs, game speed, and the maps you skipped before the run) and sends it the next time you're online, so we can balance towers, maps and global buffs. No personal info is included.
