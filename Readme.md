@@ -2,12 +2,19 @@
 
 Welcome to **Dual Front TD**! This is a 100% free indie passion project built for tower defense fans who appreciate deep buildcraft, challenging waves, and zero mobile paywalls. No ads, no microtransactions, and all previous APK builds remain preserved and playable on our GitHub releases page.
 
-- **Latest Android APK (`v0.0.1.064`):** [Dual-Front-TD-direct-v0.0.1.064.apk](apk/Dual-Front-TD-direct-v0.0.1.064.apk)
+- **Latest Android APK (`v0.0.1.065`):** [Dual-Front-TD-direct-v0.0.1.065.apk](apk/Dual-Front-TD-direct-v0.0.1.065.apk)
 - **Local ADB Companion Runner:** [`apk/Dual-Front-TD-ADB.exe`](apk/Dual-Front-TD-ADB.exe)
 
 ---
 
-### 🚀 What's New in Version 0.0.1.064 (Build #85)
+### 🚀 What's New in Version 0.0.1.065 (Build #86)
+
+- **Lossless Mid-Wave Save & Resume:** Closing or backgrounding mid-wave or during auto-wave now preserves live enemies, remaining spawns, builds, and upgrades without round rollback, resuming safely paused.
+- **Persistent Twin-Pad Links & Affinity Badges:** Dashed teleporter links stay visible across deselection and auto-close (and show free twin pads for maxed towers); tower and enemy cards now label affinities as **Offense**, **Defense**, and **Support**.
+- **Sleeker Top HUD & Gold Coin Icon:** Slimmed the floating top HUD bar while keeping full tap accessibility, added a crisp circular Gold Coin icon, and spaced compact-HUD tips across Waves 4, 8, and 14.
+- **Pause Menu, Music Playlist & 4-Class Preview:** Placed quick Patch Notes access in the Pause header, centered simulation speed labels, cleared temporary dislike highlights when tracks cycle back, and unified the Live-Fire preview to the 4 tower classes.
+
+#### Version 0.0.1.064 (Build #85)
 
 - **Smoother 60/120 FPS Battle Rendering:** Reduced per-frame memory churn in the battlefield canvas renderer for steadier frame pacing during dense late-game waves.
 - **Refined Menu & Studio Layouts:** Modularized the pause menu, audio/visual customization hub, asset vault, and generator studio with responsive, cleaner layouts.
@@ -43,22 +50,3 @@ Welcome to **Dual Front TD**! This is a 100% free indie passion project built fo
 - **Linked Teleport Pad Preview & Core Card Polish:**
   - Selecting a non-max tower on a teleport pad now draws a dashed line and ring to its matching twin pad so you can preview teleport swaps before tapping.
   - Updated **Singularity Core** incoming enemy rows to display across two lines cleanly with scrollable overflow in compact landscape layouts.
-
----
-
-#### Version 0.0.1.060 (Build #81)
-
-🌀 **Singularity Core Card, Adaptive Wave HUD, Tower Info Cards & Early-Game Coach Marks**
-- **Singularity Core Card & Open Portal Visuals:**
-  - Restyled the lane-end **Singularity Core** in both 2D and 3D modes as an open crimson prism portal with inward-flowing approach chevrons.
-  - Tap the Singularity Core to inspect live Core HP, upcoming wave enemies with shape weaknesses, the `x1.2` / `x0.5` shape multiplier rule, and rotating tactical tips without blocking adjacent tower or pad taps.
-- **Maxed Tower Info Card & Larger Upgrade Squircles:**
-  - Selecting any Tier-3, Final Form, or **Synergy Conduit** tower displays a compact inspection card showing class, shape, and element strengths, weaknesses, active aura counts, and a direct button to open the **Synergies Menu**.
-  - Enlarged build and upgrade squircles for easier tapping and moved **Target Priority** and **Sell** controls into a cleaner vertical action column.
-- **Single Adaptive Wave Button & Compact Top HUD:**
-  - Unified the Wave Launch and `AUTO` controls into a single adaptive wave pill, and added a compact HUD collapse/expand toggle (`-` / `+`) that trims the top bar down to wave state, pause gear, and Synergy Conduit status.
-  - Opening the **Synergies Menu** now pauses the battlefield cleanly and remains accessible even while the top HUD is collapsed.
-- **Smart Early-Game Coach Marks:**
-  - Added context-aware, non-intrusive tips highlighting a clear pair of teleport pads before Wave 1, pointing to the edge teleport tabs after placing your first tower, reminding you to warp idle towers across fronts, and explaining Heavy/Stellar unlock milestones at 6 and 8 towers.
-- **Visual Clarity & Bug Fixes:**
-  - Updated user-visible capstone terminology to **Synergy Conduit** and **Synergies Menu**, slowed synergy link pulse dots for clearer readability, and fixed floating damage text lingering when paused or between waves.
