@@ -2,12 +2,18 @@
 
 Welcome to **Dual Front TD**! This is a 100% free indie passion project built for tower defense fans who appreciate deep buildcraft, challenging waves, and zero mobile paywalls. No ads, no microtransactions, and all previous APK builds remain preserved and playable on our GitHub releases page.
 
-- **Latest Android APK (`v0.0.1.063`):** [Dual-Front-TD-direct-v0.0.1.063.apk](apk/Dual-Front-TD-direct-v0.0.1.063.apk)
+- **Latest Android APK (`v0.0.1.064`):** [Dual-Front-TD-direct-v0.0.1.064.apk](apk/Dual-Front-TD-direct-v0.0.1.064.apk)
 - **Local ADB Companion Runner:** [`apk/Dual-Front-TD-ADB.exe`](apk/Dual-Front-TD-ADB.exe)
 
 ---
 
-### 🚀 What's New in Version 0.0.1.063 (Build #84)
+### 🚀 What's New in Version 0.0.1.064 (Build #85)
+
+- **Smoother 60/120 FPS Battle Rendering:** Reduced per-frame memory churn in the battlefield canvas renderer for steadier frame pacing during dense late-game waves.
+- **Refined Menu & Studio Layouts:** Modularized the pause menu, audio/visual customization hub, asset vault, and generator studio with responsive, cleaner layouts.
+- **Reliability & Sync Hardening:** Strengthened leaderboard networking, offline save resilience, and error handling across release variants.
+
+#### Version 0.0.1.063 (Build #84)
 
 - Added an in-app Patch Notes panel inside the pause menu.
 - Bundled offline release history so version notes open without internet access.
@@ -40,8 +46,6 @@ Welcome to **Dual Front TD**! This is a 100% free indie passion project built fo
 
 ---
 
-### 📦 Recent Patch History
-
 #### Version 0.0.1.060 (Build #81)
 
 🌀 **Singularity Core Card, Adaptive Wave HUD, Tower Info Cards & Early-Game Coach Marks**
@@ -58,23 +62,3 @@ Welcome to **Dual Front TD**! This is a 100% free indie passion project built fo
   - Added context-aware, non-intrusive tips highlighting a clear pair of teleport pads before Wave 1, pointing to the edge teleport tabs after placing your first tower, reminding you to warp idle towers across fronts, and explaining Heavy/Stellar unlock milestones at 6 and 8 towers.
 - **Visual Clarity & Bug Fixes:**
   - Updated user-visible capstone terminology to **Synergy Conduit** and **Synergies Menu**, slowed synergy link pulse dots for clearer readability, and fixed floating damage text lingering when paused or between waves.
-
----
-
-### 📦 Recent Patch History
-
-#### Version 0.0.1.059 (Build #80)
-
-✨ **Single-Line Pause Header, Upgraded Synergy Beams & Numbered Cosmetics**
-- **Single-Line Pause Header:** Moved the version badge and a cleaner percentage-free **`VOLUME`** / **`MUTED`** badge directly inline onto the **`GAME PAUSED`** header row next to the **`X`** button.
-- **Upgraded Synergy & Linked-Twin Beams:** All **global aura** beams now use the sleek dual-layer beam style with larger traveling pulse dots, while **matching-pad twin** links use the thicker rounded teleport-beam style.
-- **Sequential `#1..#N` Numbering & Cleaner Catalogs:** Removed repeating `2–5` slot numbers and all version/build numbers from skins, map themes, HUD themes, SFX packs, gunfire sounds, and music tracks—numbering everything cleanly `#1..#N`.
-
----
-
-#### Version 0.0.1.058 (Build #79)
-
-🎛️ **Pause Menu Layout, Volume Badge, Mandatory Save Reset & 3D Preview Stage**
-- **Mandatory Score Submission on Active Run Reset:** Confirming a mid-run reset now prompts for confirmation and executes **`"SAVE SCORE & GENERATE NEW MAP"`**, while pre-Wave-1 zero-score resets continue regenerating immediately without saving empty entries.
-- **Live 3D Tower Previews in Customizations Hub:** Switching `RENDER MODE` to **3D Isometric** inside Audio & Visual Customization renders live 3D pillar/obelisk rigs directly inside the main showcase and multi-class skin preview tiles, accompanied by a **`2D`** / **`3D`** mode indicator badge.
-- **Front-and-Center Pause Menu Volume Badge & Cleaner Hierarchy:** Moved the Volume Mixer into a prominent clickable **`VOLUME`** badge, placed **`"END RUN & GENERATE NEW MAP"`** directly beneath **`"RESUME BATTLE"`**, and moved **`"AUDIO & VISUAL CUSTOMIZATION"`** immediately above the footer update check button.
