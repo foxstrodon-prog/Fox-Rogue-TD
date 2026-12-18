@@ -2,12 +2,20 @@
 
 Welcome to **Dual Front TD**! This is a 100% free indie passion project built for tower defense fans who appreciate deep buildcraft, challenging waves, and zero mobile paywalls. No ads, no microtransactions, and all previous APK builds remain preserved and playable on our GitHub releases page.
 
-- **Latest Android APK (`v0.0.1.066`):** [Dual-Front-TD-direct-v0.0.1.066.apk](apk/Dual-Front-TD-direct-v0.0.1.066.apk)
+- **Latest Android APK (`v0.0.1.067`):** [Dual-Front-TD-direct-v0.0.1.067.apk](apk/Dual-Front-TD-direct-v0.0.1.067.apk)
 - **Local ADB Companion Runner:** [`apk/Dual-Front-TD-ADB.exe`](apk/Dual-Front-TD-ADB.exe)
 
 ---
 
-### 🚀 What's New in Version 0.0.1.066 (Build #87)
+### 🚀 What's New in Version 0.0.1.067 (Build #88)
+
+- **Tactical Pacing & Difficulty Rebalance:** Faster combat pacing and rebalanced difficulty durations across Easy (15–25 min, 0–1 Collapse), Medium (25–35 min, 2–3 Singularity Collapses), and Hard (~1h endgame gauntlet, 4–6 Collapses).
+- **Centered 3D Turrets, 3D Auras & Cyber-Prism Core:** Centered 3D turrets across all screen rotations, added full 2D-parity animated 3D aura rings, and introduced a vibrant Cyber-Prism Singularity Core.
+- **Teleport Previews, Auto-Close & Shutter VFX:** Blank-tile selection now previews dotted twin-pad teleport links, clicking Teleport auto-closes the upgrade squircle, and paired mechanical barn-door shutters animate every warp.
+- **Unified Upgrade Badges & Smart High-Scrap Alerts:** Consolidated maxed-tower duplicate indicators into a single badge on upgrade cards and updated high-scrap reminders to trigger above 2x your highest unlocked tower cost with per-wave and cooldown caps.
+- **Instant Callsign Sync & Analytics Timing:** Post-round scoreboard callsign saves now update completed runs immediately, and the Run Analytics Dashboard tracks per-round combat time, active play time, and Pause-Menu game speed increases.
+
+#### Version 0.0.1.066 (Build #87)
 
 - **Clean Dialog Priority & Menu Routing:** Enforced single top-level dialog exclusivity and mutually exclusive developer drawers so overlapping popups no longer stack unexpectedly, alongside unified header rows across dialogs.
 - **Steadier Mid-Wave Restore & Rendering:** Bounded mid-wave restore capacity and cached enemy blueprint and cryo shatter geometry for smoother late-wave simulation and resume reliability.
@@ -26,16 +34,10 @@ Welcome to **Dual Front TD**! This is a 100% free indie passion project built fo
 - **Refined Menu & Studio Layouts:** Modularized the pause menu, audio/visual customization hub, asset vault, and generator studio with responsive, cleaner layouts.
 - **Reliability & Sync Hardening:** Strengthened leaderboard networking, offline save resilience, and error handling across release variants.
 
+### 📦 Recent Patch History
+
 #### Version 0.0.1.063 (Build #84)
 
 - Added an in-app Patch Notes panel inside the pause menu.
 - Bundled offline release history so version notes open without internet access.
 - Improved pause menu layout with quick access to recent version changes.
-
-### 📦 Recent Patch History
-
-#### Version 0.0.1.062 (Build #83)
-
-📊 **Balance & Telemetry Updates**
-- **Run Reports:** at the end of every run the game saves a short summary (towers, waves, buffs, game speed, and the maps you skipped before the run) and sends it the next time you're online, so we can balance towers, maps and global buffs. No personal info is included.
-- **Pre-Combat Map Re-Roll Tracking:** Maps you re-roll before starting a run are now counted in that run's report, so we can tune how maps are generated.
