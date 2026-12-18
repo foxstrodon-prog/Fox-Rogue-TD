@@ -2,12 +2,19 @@
 
 Welcome to **Dual Front TD**! This is a 100% free indie passion project built for tower defense fans who appreciate deep buildcraft, challenging waves, and zero mobile paywalls. No ads, no microtransactions, and all previous APK builds remain preserved and playable on our GitHub releases page.
 
-- **Latest Android APK (`v0.0.1.067`):** [Dual-Front-TD-direct-v0.0.1.067.apk](apk/Dual-Front-TD-direct-v0.0.1.067.apk)
+- **Latest Android APK (`v0.0.1.068`):** [Dual-Front-TD-direct-v0.0.1.068.apk](apk/Dual-Front-TD-direct-v0.0.1.068.apk)
 - **Local ADB Companion Runner:** [`apk/Dual-Front-TD-ADB.exe`](apk/Dual-Front-TD-ADB.exe)
 
 ---
 
-### 🚀 What's New in Version 0.0.1.067 (Build #88)
+### 🚀 What's New in Version 0.0.1.068 (Build #89)
+
+- **Singularity Core 5-Point Star & Continuous Rotation:** Replaced the Core's center cross with a crisp 5-point nova star and switched every Core prism layer to smooth, non-reversing continuous rotation with zero reset seams.
+- **Elevated 3D Pillar Bases & Head-Shape Max Pulse:** Raised 3D towers atop tapered obelisk, monolith, and fluted cylinder pillars that rotate naturally with screen orientation while keeping turret tops centered, and moved the pulsing Tier-4 gold aura directly onto each 3D turret head's shape.
+- **Dual Barn-Door Teleport Beam VFX:** Towers now squeeze smoothly into and unfold out of the warp beam on open pads without opaque tile doors, paired with a pad-to-pad warp laser that pinches and fizzles out.
+- **HUD Shrink Onboarding & Clear Range Labels:** Selecting your first glowing pad now queues `"Double-tap the HUD to shrink"` immediately afterward, and all upgrade cards, aura badges, and menus now display `RANGE` consistently instead of `RNG`.
+
+#### Version 0.0.1.067 (Build #88)
 
 - **Tactical Pacing & Difficulty Rebalance:** Faster combat pacing and rebalanced difficulty durations across Easy (15–25 min, 0–1 Collapse), Medium (25–35 min, 2–3 Singularity Collapses), and Hard (~1h endgame gauntlet, 4–6 Collapses).
 - **Centered 3D Turrets, 3D Auras & Cyber-Prism Core:** Centered 3D turrets across all screen rotations, added full 2D-parity animated 3D aura rings, and introduced a vibrant Cyber-Prism Singularity Core.
@@ -33,11 +40,3 @@ Welcome to **Dual Front TD**! This is a 100% free indie passion project built fo
 - **Smoother 60/120 FPS Battle Rendering:** Reduced per-frame memory churn in the battlefield canvas renderer for steadier frame pacing during dense late-game waves.
 - **Refined Menu & Studio Layouts:** Modularized the pause menu, audio/visual customization hub, asset vault, and generator studio with responsive, cleaner layouts.
 - **Reliability & Sync Hardening:** Strengthened leaderboard networking, offline save resilience, and error handling across release variants.
-
-### 📦 Recent Patch History
-
-#### Version 0.0.1.063 (Build #84)
-
-- Added an in-app Patch Notes panel inside the pause menu.
-- Bundled offline release history so version notes open without internet access.
-- Improved pause menu layout with quick access to recent version changes.
