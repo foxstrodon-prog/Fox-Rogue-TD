@@ -2,12 +2,19 @@
 
 Welcome to **Dual Front TD**! This is a 100% free indie passion project built for tower defense fans who appreciate deep buildcraft, challenging waves, and zero mobile paywalls. No ads, no microtransactions, and all previous APK builds remain preserved and playable on our GitHub releases page.
 
-- **Latest Android APK (`v0.0.1.068`):** [Dual-Front-TD-direct-v0.0.1.068.apk](apk/Dual-Front-TD-direct-v0.0.1.068.apk)
+- **Latest Android APK (`v0.0.1.069`):** [Dual-Front-TD-direct-v0.0.1.069.apk](apk/Dual-Front-TD-direct-v0.0.1.069.apk)
 - **Local ADB Companion Runner:** [`apk/Dual-Front-TD-ADB.exe`](apk/Dual-Front-TD-ADB.exe)
 
 ---
 
-### 🚀 What's New in Version 0.0.1.068 (Build #89)
+### 🚀 What's New in Version 0.0.1.069 (Build #90)
+
+- **Calming Lane Flow, Static Battery Bolt & Seamless `BEGIN` Glow:** Slowed ambient lane flow dots to a relaxed pace, replaced battery charging animation loops with a compact static lightning bolt beside the percentage, and smoothed the `BEGIN` button into a subtle, seamless breathing glow.
+- **First-`BEGIN` Auto-Compact HUD & Resize Tip:** Pressing `BEGIN` for the first time automatically compacts the top HUD and shows `"Double-tap the HUD to change its size"` so combat starts cleanly without early pre-wave popups.
+- **Centered Pause Menu & Crisp Narrow-Phone Header:** Centered the Pause Menu safely within viewport bounds with internal scrolling on compact mobile screens and kept `"GAME PAUSED"` crisp on a single line across narrow phones and tablets.
+- **Arcade Callsign Prompt & Auto-Lock:** Ending a scored run to generate a new map now saves the score immediately and prompts for a pass-and-play callsign, automatically locking in your typed name or active default if you close the menu or exit the app.
+
+#### Version 0.0.1.068 (Build #89)
 
 - **Singularity Core 5-Point Star & Continuous Rotation:** Replaced the Core's center cross with a crisp 5-point nova star and switched every Core prism layer to smooth, non-reversing continuous rotation with zero reset seams.
 - **Elevated 3D Pillar Bases & Head-Shape Max Pulse:** Raised 3D towers atop tapered obelisk, monolith, and fluted cylinder pillars that rotate naturally with screen orientation while keeping turret tops centered, and moved the pulsing Tier-4 gold aura directly onto each 3D turret head's shape.
@@ -34,9 +41,3 @@ Welcome to **Dual Front TD**! This is a 100% free indie passion project built fo
 - **Persistent Twin-Pad Links & Affinity Badges:** Dashed teleporter links stay visible across deselection and auto-close (and show free twin pads for maxed towers); tower and enemy cards now label affinities as **Offense**, **Defense**, and **Support**.
 - **Sleeker Top HUD & Gold Coin Icon:** Slimmed the floating top HUD bar while keeping full tap accessibility, added a crisp circular Gold Coin icon, and spaced compact-HUD tips across Waves 4, 8, and 14.
 - **Pause Menu, Music Playlist & 4-Class Preview:** Placed quick Patch Notes access in the Pause header, centered simulation speed labels, cleared temporary dislike highlights when tracks cycle back, and unified the Live-Fire preview to the 4 tower classes.
-
-#### Version 0.0.1.064 (Build #85)
-
-- **Smoother 60/120 FPS Battle Rendering:** Reduced per-frame memory churn in the battlefield canvas renderer for steadier frame pacing during dense late-game waves.
-- **Refined Menu & Studio Layouts:** Modularized the pause menu, audio/visual customization hub, asset vault, and generator studio with responsive, cleaner layouts.
-- **Reliability & Sync Hardening:** Strengthened leaderboard networking, offline save resilience, and error handling across release variants.
