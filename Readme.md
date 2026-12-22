@@ -2,12 +2,18 @@
 
 Welcome to **Dual Front TD**! This is a 100% free indie passion project built for tower defense fans who appreciate deep buildcraft, challenging waves, and zero mobile paywalls. No ads, no microtransactions, and all previous APK builds remain preserved and playable on our GitHub releases page.
 
-- **Latest Android APK (`v0.0.1.069`):** [Dual-Front-TD-direct-v0.0.1.069.apk](apk/Dual-Front-TD-direct-v0.0.1.069.apk)
+- **Latest Android APK (`v0.0.1.070`):** [Dual-Front-TD-direct-v0.0.1.070.apk](apk/Dual-Front-TD-direct-v0.0.1.070.apk)
 - **Local ADB Companion Runner:** [`apk/Dual-Front-TD-ADB.exe`](apk/Dual-Front-TD-ADB.exe)
 
 ---
 
-### 🚀 What's New in Version 0.0.1.069 (Build #90)
+### What's New in Version 0.0.1.070 (Build #91)
+
+- **Background Sync Upgrade Resilience:** Added seamless compatibility handling for pending leaderboard and run-summary background jobs across app upgrades so offline queues finish cleanly without interruption.
+- **Companion Launcher & Packaging Cleanup:** Corrected the Windows companion launcher target package identifier, unified the Android app theme and project naming, and aligned environment leaderboard defaults with backend rules.
+- **Updated Security & Maintainer Guides:** Refreshed `SECURITY.md`, `CODE_OF_CONDUCT.md`, Firebase setup notes, contributor commands, and `README.md` with accurate Dual Front TD workflows and private reporting links.
+
+#### Version 0.0.1.069 (Build #90)
 
 - **Calming Lane Flow, Static Battery Bolt & Seamless `BEGIN` Glow:** Slowed ambient lane flow dots to a relaxed pace, replaced battery charging animation loops with a compact static lightning bolt beside the percentage, and smoothed the `BEGIN` button into a subtle, seamless breathing glow.
 - **First-`BEGIN` Auto-Compact HUD & Resize Tip:** Pressing `BEGIN` for the first time automatically compacts the top HUD and shows `"Double-tap the HUD to change its size"` so combat starts cleanly without early pre-wave popups.
@@ -34,10 +40,3 @@ Welcome to **Dual Front TD**! This is a 100% free indie passion project built fo
 - **Clean Dialog Priority & Menu Routing:** Enforced single top-level dialog exclusivity and mutually exclusive developer drawers so overlapping popups no longer stack unexpectedly, alongside unified header rows across dialogs.
 - **Steadier Mid-Wave Restore & Rendering:** Bounded mid-wave restore capacity and cached enemy blueprint and cryo shatter geometry for smoother late-wave simulation and resume reliability.
 - **Layout, Contrast & Control Polish:** Shared UI kit primitives and refined spacing eliminate overflow and clipping across the Pause Menu, Asset Vault, Run Summary, Leaderboard, and Customization previews.
-
-#### Version 0.0.1.065 (Build #86)
-
-- **Lossless Mid-Wave Save & Resume:** Closing or backgrounding mid-wave or during auto-wave now preserves live enemies, remaining spawns, builds, and upgrades without round rollback, resuming safely paused.
-- **Persistent Twin-Pad Links & Affinity Badges:** Dashed teleporter links stay visible across deselection and auto-close (and show free twin pads for maxed towers); tower and enemy cards now label affinities as **Offense**, **Defense**, and **Support**.
-- **Sleeker Top HUD & Gold Coin Icon:** Slimmed the floating top HUD bar while keeping full tap accessibility, added a crisp circular Gold Coin icon, and spaced compact-HUD tips across Waves 4, 8, and 14.
-- **Pause Menu, Music Playlist & 4-Class Preview:** Placed quick Patch Notes access in the Pause header, centered simulation speed labels, cleared temporary dislike highlights when tracks cycle back, and unified the Live-Fire preview to the 4 tower classes.
