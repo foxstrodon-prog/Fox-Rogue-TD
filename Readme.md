@@ -2,12 +2,18 @@
 
 Welcome to **Dual Front TD**! This is a 100% free indie passion project built for tower defense fans who appreciate deep buildcraft, challenging waves, and zero mobile paywalls. No ads, no microtransactions, and all previous APK builds remain preserved and playable on our GitHub releases page.
 
-- **Latest Android APK (`v0.0.1.070`):** [Dual-Front-TD-direct-v0.0.1.070.apk](apk/Dual-Front-TD-direct-v0.0.1.070.apk)
+- **Latest Android APK (`v0.0.1.071`):** [Dual-Front-TD-direct-v0.0.1.071.apk](apk/Dual-Front-TD-direct-v0.0.1.071.apk)
 - **Local ADB Companion Runner:** [`apk/Dual-Front-TD-ADB.exe`](apk/Dual-Front-TD-ADB.exe)
 
 ---
 
-### What's New in Version 0.0.1.070 (Build #91)
+### What's New in Version 0.0.1.071 (Build #92)
+
+- **Reduced Effects Switch:** Added a Comfort section in the Pause Menu's Volume Mixer with a `Reduced Effects` switch that turns off screen shake and softens full-screen flashes during heavy impacts and singularity collapses.
+- **Haptic Feedback:** Added a `Haptic Feedback` switch in the Volume Mixer with tactile pulses for placing towers, upgrading towers, and core-damage alerts, following your device's touch feedback setting.
+- **Improved Leaderboard Security:** Improved leaderboard security.
+
+#### Version 0.0.1.070 (Build #91)
 
 - **Background Sync Upgrade Resilience:** Added seamless compatibility handling for pending leaderboard and run-summary background jobs across app upgrades so offline queues finish cleanly without interruption.
 - **Companion Launcher & Packaging Cleanup:** Corrected the Windows companion launcher target package identifier, unified the Android app theme and project naming, and aligned environment leaderboard defaults with backend rules.
@@ -34,9 +40,3 @@ Welcome to **Dual Front TD**! This is a 100% free indie passion project built fo
 - **Teleport Previews, Auto-Close & Shutter VFX:** Blank-tile selection now previews dotted twin-pad teleport links, clicking Teleport auto-closes the upgrade squircle, and paired mechanical barn-door shutters animate every warp.
 - **Unified Upgrade Badges & Smart High-Scrap Alerts:** Consolidated maxed-tower duplicate indicators into a single badge on upgrade cards and updated high-scrap reminders to trigger above 2x your highest unlocked tower cost with per-wave and cooldown caps.
 - **Instant Callsign Sync & Analytics Timing:** Post-round scoreboard callsign saves now update completed runs immediately, and the Run Analytics Dashboard tracks per-round combat time, active play time, and Pause-Menu game speed increases.
-
-#### Version 0.0.1.066 (Build #87)
-
-- **Clean Dialog Priority & Menu Routing:** Enforced single top-level dialog exclusivity and mutually exclusive developer drawers so overlapping popups no longer stack unexpectedly, alongside unified header rows across dialogs.
-- **Steadier Mid-Wave Restore & Rendering:** Bounded mid-wave restore capacity and cached enemy blueprint and cryo shatter geometry for smoother late-wave simulation and resume reliability.
-- **Layout, Contrast & Control Polish:** Shared UI kit primitives and refined spacing eliminate overflow and clipping across the Pause Menu, Asset Vault, Run Summary, Leaderboard, and Customization previews.
